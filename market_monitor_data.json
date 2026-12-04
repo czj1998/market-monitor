@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 05:35:27",
+  "generated_at": "2026-12-04 10:38:17",
   "indices": {
     "^GSPC": {
       "price": 7405.98,
@@ -34,12 +34,12 @@
       "low": 9669.74
     },
     "^VIX": {
-      "price": 18.46,
-      "previous_close": 18.38,
-      "change": 0.08,
-      "change_pct": 0.44,
-      "high": 0.0,
-      "low": 0.0
+      "price": 20.57,
+      "previous_close": 18.46,
+      "change": 2.11,
+      "change_pct": 11.43,
+      "high": 21.53,
+      "low": 20.57
     },
     "SMH": {
       "price": 469.17,
@@ -149,14 +149,14 @@
     }
   },
   "vix_analysis": {
-    "vix_value": 18.46,
-    "vix_change_pct": 0.44,
-    "state": "健康常态 / 情绪均衡",
-    "advice": "市场情绪乐观，无系统性做空风险，科技成长股估值环境舒适。"
+    "vix_value": 20.57,
+    "vix_change_pct": 11.43,
+    "state": "情绪警戒 / 波动加剧",
+    "advice": "避险情绪升温，谨防盘中急跌跳水。"
   },
   "star50_prediction": {
-    "composite_score": 1.49,
-    "expected_open_gap_pct": 0.67,
+    "composite_score": 1.19,
+    "expected_open_gap_pct": 0.54,
     "verdict": "偏多震荡 · 逢低布局 (BULLISH BIAS)",
     "action_code": "逢低低吸 (BUY_DIP)",
     "opening_strategy": "次日早盘 588000 情绪偏暖，预计温和高开 (+0.3% ~ +0.8%)。重点跟随中芯国际与澜起科技分时量能，可在盘初回踩均线时顺势建仓。",
@@ -172,25 +172,25 @@
   "midday_arbitrage": {
     "smic": {
       "name": "中芯国际",
-      "price": 51.1,
+      "price": 50.85,
       "prev": 53.25,
-      "pct": -4.04
+      "pct": -4.51
     },
     "huahong": {
       "name": "华虹宏力",
-      "price": 75.0,
+      "price": 76.0,
       "prev": 78.15,
-      "pct": -4.03
+      "pct": -2.75
     },
     "star_etf": {
       "name": "科创50ETF华夏",
-      "price": 1.456,
+      "price": 1.442,
       "prev": 1.459,
-      "pct": -0.21
+      "pct": -1.17
     },
     "ks11": {
-      "price": 5306.65,
-      "pct": -3.83
+      "price": 5241.55,
+      "pct": -5.01
     }
   }
 }

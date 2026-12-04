@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 10:38:17",
+  "generated_at": "2026-12-04 11:39:23",
   "indices": {
     "^GSPC": {
       "price": 7405.98,
@@ -34,12 +34,12 @@
       "low": 9669.74
     },
     "^VIX": {
-      "price": 20.57,
+      "price": 20.14,
       "previous_close": 18.46,
-      "change": 2.11,
-      "change_pct": 11.43,
+      "change": 1.68,
+      "change_pct": 9.1,
       "high": 21.53,
-      "low": 20.57
+      "low": 20.11
     },
     "SMH": {
       "price": 469.17,
@@ -96,7 +96,7 @@
       "previous_close": 457.75,
       "change": 32.68,
       "change_pct": 7.14,
-      "high": 492.68,
+      "high": 492.69,
       "low": 465.02
     },
     "AVGO": {
@@ -149,8 +149,8 @@
     }
   },
   "vix_analysis": {
-    "vix_value": 20.57,
-    "vix_change_pct": 11.43,
+    "vix_value": 20.14,
+    "vix_change_pct": 9.1,
     "state": "情绪警戒 / 波动加剧",
     "advice": "避险情绪升温，谨防盘中急跌跳水。"
   },

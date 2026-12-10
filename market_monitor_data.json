@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 09:30:14",
+  "generated_at": "2026-12-10 11:31:25",
   "indices": {
     "^GSPC": {
       "price": 7258.07,
@@ -34,12 +34,12 @@
       "low": 8869.78
     },
     "^VIX": {
-      "price": 21.62,
+      "price": 21.15,
       "previous_close": 20.73,
-      "change": 0.89,
-      "change_pct": 4.29,
+      "change": 0.42,
+      "change_pct": 2.03,
       "high": 22.16,
-      "low": 21.5
+      "low": 21.15
     },
     "SMH": {
       "price": 435.76,
@@ -149,8 +149,8 @@
     }
   },
   "vix_analysis": {
-    "vix_value": 21.62,
-    "vix_change_pct": 4.29,
+    "vix_value": 21.15,
+    "vix_change_pct": 2.03,
     "state": "情绪警戒 / 波动加剧",
     "advice": "避险情绪升温，谨防盘中急跌跳水。"
   },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 01:46:04",
+  "generated_at": "2026-12-17 03:29:11",
   "indices": {
     "^GSPC": {
       "price": 6974.08,
@@ -112,14 +112,14 @@
       "previous_close": 743.26,
       "change": 58.53,
       "change_pct": 7.87,
-      "high": 811.06,
+      "high": 811.11,
       "low": 777.7
     },
     "MSFT": {
       "price": 422.29,
-      "previous_close": 428.19,
-      "change": -5.9,
-      "change_pct": -1.38,
+      "previous_close": 422.28,
+      "change": 0.01,
+      "change_pct": 0.0,
       "high": 426.3,
       "low": 418.67
     },
@@ -163,7 +163,7 @@
     "risk_alert": "防范冲高回落：若高开超 +2.5% 严禁无脑追涨，等待开盘15分钟分时回踩确认均线支撑后再行低吸。"
   },
   "money_effect": {
-    "avg_tech_change_pct": 4.05,
+    "avg_tech_change_pct": 4.19,
     "up_count": 8,
     "down_count": 2,
     "dominant_style": "进攻型成长 (High Beta Tech)",
@@ -172,25 +172,25 @@
   "midday_arbitrage": {
     "smic": {
       "name": "中芯国际",
-      "price": 49.9,
+      "price": 50.3,
       "prev": 49.98,
-      "pct": -0.16
+      "pct": 0.64
     },
     "huahong": {
       "name": "华虹宏力",
-      "price": 72.4,
+      "price": 72.0,
       "prev": 72.7,
-      "pct": -0.41
+      "pct": -0.96
     },
     "star_etf": {
       "name": "科创50ETF华夏",
-      "price": 1.419,
+      "price": 1.415,
       "prev": 1.419,
-      "pct": 0.0
+      "pct": -0.28
     },
     "ks11": {
-      "price": 5128.99,
-      "pct": 2.37
+      "price": 5131.87,
+      "pct": 1.83
     }
   }
 }

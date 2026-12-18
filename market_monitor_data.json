@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 00:28:57",
+  "generated_at": "2026-12-18 02:40:16",
   "indices": {
     "^GSPC": {
       "price": 7196.6,
@@ -172,25 +172,25 @@
   "midday_arbitrage": {
     "smic": {
       "name": "中芯国际",
-      "price": 50.1,
-      "prev": 49.98,
-      "pct": 0.24
+      "price": 50.75,
+      "prev": 50.1,
+      "pct": 1.3
     },
     "huahong": {
       "name": "华虹宏力",
-      "price": 72.35,
-      "prev": 72.7,
-      "pct": -0.48
+      "price": 74.75,
+      "prev": 72.35,
+      "pct": 3.32
     },
     "star_etf": {
       "name": "科创50ETF华夏",
-      "price": 1.416,
-      "prev": 1.419,
-      "pct": -0.21
+      "price": 1.423,
+      "prev": 1.416,
+      "pct": 0.49
     },
     "ks11": {
-      "price": 5151.69,
-      "pct": 2.22
+      "price": 5135.68,
+      "pct": -0.35
     }
   }
 }

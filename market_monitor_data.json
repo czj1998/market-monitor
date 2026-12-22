@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 04:07:55",
+  "generated_at": "2026-12-22 12:06:52",
   "indices": {
     "^GSPC": {
       "price": 7349.16,
@@ -34,12 +34,12 @@
       "low": 9919.51
     },
     "^VIX": {
-      "price": 17.0,
-      "previous_close": 17.39,
-      "change": -0.39,
-      "change_pct": -2.24,
-      "high": 17.94,
-      "low": 16.85
+      "price": 17.76,
+      "previous_close": 17.0,
+      "change": 0.76,
+      "change_pct": 4.47,
+      "high": 17.81,
+      "low": 17.46
     },
     "SMH": {
       "price": 465.93,
@@ -89,7 +89,7 @@
       "change": -25.87,
       "change_pct": -1.8,
       "high": 1422.94,
-      "low": 1383.67
+      "low": 1383.66
     },
     "AMD": {
       "price": 504.94,
@@ -129,7 +129,7 @@
       "change": 7.67,
       "change_pct": 2.72,
       "high": 296.69,
-      "low": 288.48
+      "low": 288.5
     },
     "AAPL": {
       "price": 342.01,
@@ -149,8 +149,8 @@
     }
   },
   "vix_analysis": {
-    "vix_value": 17.0,
-    "vix_change_pct": -2.24,
+    "vix_value": 17.76,
+    "vix_change_pct": 4.47,
     "state": "健康常态 / 情绪均衡",
     "advice": "市场情绪乐观，无系统性做空风险，科技成长股估值环境舒适。"
   },
@@ -172,25 +172,25 @@
   "midday_arbitrage": {
     "smic": {
       "name": "中芯国际",
-      "price": 46.9,
+      "price": 45.94,
       "prev": 49.18,
-      "pct": -4.64
+      "pct": -6.59
     },
     "huahong": {
       "name": "华虹宏力",
-      "price": 68.3,
+      "price": 66.65,
       "prev": 72.5,
-      "pct": -5.79
+      "pct": -8.07
     },
     "star_etf": {
       "name": "科创50ETF华夏",
-      "price": 1.382,
+      "price": 1.353,
       "prev": 1.408,
-      "pct": -1.85
+      "pct": -3.91
     },
     "ks11": {
-      "price": 5195.79,
-      "pct": -1.79
+      "price": 5173.41,
+      "pct": -2.21
     }
   }
 }

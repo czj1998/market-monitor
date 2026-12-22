@@ -1,196 +1,196 @@
 {
-  "generated_at": "2026-12-21 12:21:44",
+  "generated_at": "2026-12-22 02:39:39",
   "indices": {
     "^GSPC": {
-      "price": 7301.33,
-      "previous_close": 7196.6,
-      "change": 104.73,
-      "change_pct": 1.46,
-      "high": 7317.13,
-      "low": 7181.06
+      "price": 7349.16,
+      "previous_close": 7301.33,
+      "change": 47.83,
+      "change_pct": 0.66,
+      "high": 7366.67,
+      "low": 7316.62
     },
     "^IXIC": {
-      "price": 24888.18,
-      "previous_close": 24420.18,
-      "change": 468.0,
-      "change_pct": 1.92,
-      "high": 24897.03,
-      "low": 24312.74
+      "price": 25017.28,
+      "previous_close": 24888.18,
+      "change": 129.1,
+      "change_pct": 0.52,
+      "high": 25174.38,
+      "low": 24881.69
     },
     "^DJI": {
-      "price": 49574.63,
-      "previous_close": 48973.79,
-      "change": 600.84,
-      "change_pct": 1.23,
-      "high": 49850.11,
-      "low": 49019.63
+      "price": 49799.83,
+      "previous_close": 49574.63,
+      "change": 225.2,
+      "change_pct": 0.45,
+      "high": 49931.82,
+      "low": 49654.39
     },
     "^SOX": {
-      "price": 10194.41,
-      "previous_close": 10180.03,
-      "change": 14.38,
-      "change_pct": 0.14,
-      "high": 10210.64,
-      "low": 9844.5
+      "price": 10125.62,
+      "previous_close": 10194.41,
+      "change": -68.79,
+      "change_pct": -0.67,
+      "high": 10202.37,
+      "low": 9919.51
     },
     "^VIX": {
-      "price": 17.48,
+      "price": 17.0,
       "previous_close": 17.39,
-      "change": 0.09,
-      "change_pct": 0.52,
-      "high": 17.85,
-      "low": 17.48
+      "change": -0.39,
+      "change_pct": -2.24,
+      "high": 17.94,
+      "low": 16.85
     },
     "SMH": {
-      "price": 470.61,
-      "previous_close": 468.28,
-      "change": 2.33,
-      "change_pct": 0.5,
-      "high": 471.04,
-      "low": 453.92
+      "price": 465.93,
+      "previous_close": 470.61,
+      "change": -4.68,
+      "change_pct": -0.99,
+      "high": 470.44,
+      "low": 457.79
     },
     "^RUT": {
-      "price": 2687.17,
-      "previous_close": 2667.86,
-      "change": 19.31,
-      "change_pct": 0.72,
-      "high": 2702.07,
-      "low": 2654.67
+      "price": 2695.66,
+      "previous_close": 2687.17,
+      "change": 8.49,
+      "change_pct": 0.32,
+      "high": 2701.12,
+      "low": 2683.38
     },
     "PGJ": {
-      "price": 20.98,
-      "previous_close": 20.85,
-      "change": 0.13,
-      "change_pct": 0.62,
-      "high": 21.2,
-      "low": 20.83
+      "price": 20.84,
+      "previous_close": 20.98,
+      "change": -0.14,
+      "change_pct": -0.67,
+      "high": 21.19,
+      "low": 20.8
     }
   },
   "tech_leaders": {
     "NVDA": {
-      "price": 141.22,
-      "previous_close": 137.77,
-      "change": 3.45,
-      "change_pct": 2.5,
-      "high": 141.72,
-      "low": 134.57
+      "price": 141.44,
+      "previous_close": 141.22,
+      "change": 0.22,
+      "change_pct": 0.16,
+      "high": 145.93,
+      "low": 140.19
     },
     "TSM": {
-      "price": 355.06,
-      "previous_close": 357.07,
-      "change": -2.01,
-      "change_pct": -0.56,
-      "high": 357.78,
-      "low": 348.32
+      "price": 358.04,
+      "previous_close": 355.06,
+      "change": 2.98,
+      "change_pct": 0.84,
+      "high": 363.14,
+      "low": 353.84
     },
     "ASML": {
-      "price": 1434.43,
-      "previous_close": 1396.2,
-      "change": 38.23,
-      "change_pct": 2.74,
-      "high": 1441.13,
-      "low": 1383.57
+      "price": 1408.56,
+      "previous_close": 1434.43,
+      "change": -25.87,
+      "change_pct": -1.8,
+      "high": 1422.94,
+      "low": 1383.66
     },
     "AMD": {
-      "price": 512.84,
-      "previous_close": 507.18,
-      "change": 5.66,
-      "change_pct": 1.12,
-      "high": 515.64,
-      "low": 491.24
+      "price": 504.94,
+      "previous_close": 512.84,
+      "change": -7.9,
+      "change_pct": -1.54,
+      "high": 514.3,
+      "low": 494.18
     },
     "AVGO": {
-      "price": 391.05,
-      "previous_close": 389.05,
-      "change": 2.0,
-      "change_pct": 0.51,
-      "high": 395.0,
-      "low": 381.96
+      "price": 399.79,
+      "previous_close": 391.05,
+      "change": 8.74,
+      "change_pct": 2.24,
+      "high": 403.0,
+      "low": 389.85
     },
     "MU": {
-      "price": 806.37,
-      "previous_close": 859.81,
-      "change": -53.44,
-      "change_pct": -6.22,
-      "high": 812.7,
-      "low": 764.38
+      "price": 800.0,
+      "previous_close": 806.37,
+      "change": -6.37,
+      "change_pct": -0.79,
+      "high": 807.7,
+      "low": 781.66
     },
     "MSFT": {
-      "price": 452.15,
-      "previous_close": 439.2,
-      "change": 12.95,
-      "change_pct": 2.95,
-      "high": 453.75,
-      "low": 441.78
+      "price": 458.76,
+      "previous_close": 452.15,
+      "change": 6.61,
+      "change_pct": 1.46,
+      "high": 465.74,
+      "low": 458.32
     },
     "GOOGL": {
-      "price": 282.49,
-      "previous_close": 279.92,
-      "change": 2.57,
-      "change_pct": 0.92,
-      "high": 283.27,
-      "low": 276.03
+      "price": 290.16,
+      "previous_close": 282.49,
+      "change": 7.67,
+      "change_pct": 2.72,
+      "high": 296.69,
+      "low": 288.5
     },
     "AAPL": {
-      "price": 337.76,
-      "previous_close": 328.73,
-      "change": 9.03,
-      "change_pct": 2.75,
-      "high": 338.6,
-      "low": 326.33
+      "price": 342.01,
+      "previous_close": 337.76,
+      "change": 4.25,
+      "change_pct": 1.26,
+      "high": 342.59,
+      "low": 336.11
     },
     "QCOM": {
-      "price": 168.85,
-      "previous_close": 168.01,
-      "change": 0.84,
-      "change_pct": 0.5,
-      "high": 170.63,
-      "low": 164.25
+      "price": 165.15,
+      "previous_close": 168.85,
+      "change": -3.7,
+      "change_pct": -2.19,
+      "high": 166.66,
+      "low": 162.11
     }
   },
   "vix_analysis": {
-    "vix_value": 17.48,
-    "vix_change_pct": 0.52,
+    "vix_value": 17.0,
+    "vix_change_pct": -2.24,
     "state": "健康常态 / 情绪均衡",
     "advice": "市场情绪乐观，无系统性做空风险，科技成长股估值环境舒适。"
   },
   "star50_prediction": {
-    "composite_score": 0.44,
-    "expected_open_gap_pct": 0.2,
+    "composite_score": -0.22,
+    "expected_open_gap_pct": -0.1,
     "verdict": "中性观望 · 保持不动 (NEUTRAL / WAIT)",
     "action_code": "观望等待 (HOLD_WAIT)",
     "opening_strategy": "隔夜外盘外溢效应中性，588000 次日开盘受内资存量博弈主导。维持现有底仓不动，静待盘中方向确认。",
     "risk_alert": "密切关注上午 11:30 及午盘 12:40 港股半导体与韩国KOSPI走势，若午间共振则在 13:00 执行午盘套利。"
   },
   "money_effect": {
-    "avg_tech_change_pct": 0.72,
-    "up_count": 8,
-    "down_count": 2,
-    "dominant_style": "进攻型成长 (High Beta Tech)",
-    "money_theme": "科技主线全面爆发，资金激进进攻"
+    "avg_tech_change_pct": 0.24,
+    "up_count": 6,
+    "down_count": 4,
+    "dominant_style": "防御分化轮动 (Defensive / Rotation)",
+    "money_theme": "科技震荡分化，资金趋于防御"
   },
   "midday_arbitrage": {
     "smic": {
       "name": "中芯国际",
-      "price": 49.18,
-      "prev": 50.1,
-      "pct": -1.84
+      "price": 46.88,
+      "prev": 49.18,
+      "pct": -4.68
     },
     "huahong": {
       "name": "华虹宏力",
-      "price": 72.5,
-      "prev": 73.9,
-      "pct": -1.89
+      "price": 68.3,
+      "prev": 72.5,
+      "pct": -5.79
     },
     "star_etf": {
       "name": "科创50ETF华夏",
-      "price": 1.408,
-      "prev": 1.416,
-      "pct": -0.56
+      "price": 1.391,
+      "prev": 1.408,
+      "pct": -1.21
     },
     "ks11": {
-      "price": 5290.34,
-      "pct": 2.72
+      "price": 5201.17,
+      "pct": -1.69
     }
   }
 }

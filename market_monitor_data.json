@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 03:37:04",
+  "generated_at": "2026-12-23 11:50:59",
   "indices": {
     "^GSPC": {
       "price": 7318.07,
@@ -34,12 +34,12 @@
       "low": 9494.75
     },
     "^VIX": {
-      "price": 17.35,
+      "price": 17.27,
       "previous_close": 17.0,
-      "change": 0.35,
-      "change_pct": 2.06,
-      "high": 18.22,
-      "low": 17.08
+      "change": 0.27,
+      "change_pct": 1.59,
+      "high": 17.38,
+      "low": 17.15
     },
     "SMH": {
       "price": 443.85,
@@ -149,8 +149,8 @@
     }
   },
   "vix_analysis": {
-    "vix_value": 17.35,
-    "vix_change_pct": 2.06,
+    "vix_value": 17.27,
+    "vix_change_pct": 1.59,
     "state": "健康常态 / 情绪均衡",
     "advice": "市场情绪乐观，无系统性做空风险，科技成长股估值环境舒适。"
   },
@@ -172,25 +172,25 @@
   "midday_arbitrage": {
     "smic": {
       "name": "中芯国际",
-      "price": 46.0,
+      "price": 44.48,
       "prev": 45.94,
-      "pct": 0.13
+      "pct": -3.18
     },
     "huahong": {
       "name": "华虹宏力",
-      "price": 68.35,
+      "price": 66.8,
       "prev": 66.65,
-      "pct": 2.55
+      "pct": 0.23
     },
     "star_etf": {
       "name": "科创50ETF华夏",
-      "price": 1.347,
+      "price": 1.317,
       "prev": 1.353,
-      "pct": -0.44
+      "pct": -2.66
     },
     "ks11": {
-      "price": 5199.6,
-      "pct": -1.72
+      "price": 5223.44,
+      "pct": -1.26
     }
   }
 }

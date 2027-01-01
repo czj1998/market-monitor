@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 03:58:50",
+  "generated_at": "2027-01-01 13:13:05",
   "indices": {
     "^GSPC": {
       "price": 7265.61,
@@ -38,8 +38,8 @@
       "previous_close": 16.82,
       "change": 0.87,
       "change_pct": 5.17,
-      "high": 19.47,
-      "low": 17.36
+      "high": 17.69,
+      "low": 17.69
     },
     "SMH": {
       "price": 431.04,
